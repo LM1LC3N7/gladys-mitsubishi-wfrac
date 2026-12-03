@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-03
+
 ### Security
 
 - `ws` 8.23.1 in the lock (GHSA-37g9-w4hg-h9qr, memory exhaustion from unbounded pong replies; dependency of the integration SDK).
@@ -57,6 +59,7 @@ the notes of the version's GitHub Release.
   uninstalling, cover, `THIRD_PARTY_NOTICES.md` (pywfrac and the Home
   Assistant integration, MIT), shipped in the image with `LICENSE`.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-mitsubishi-wfrac/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-mitsubishi-wfrac/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-mitsubishi-wfrac/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-mitsubishi-wfrac/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-mitsubishi-wfrac/releases/tag/v0.1.1
