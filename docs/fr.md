@@ -174,3 +174,5 @@ l'intégration Home Assistant
 [Mitsubishi-WF-RAC-Integration](https://github.com/blues-sechseck/Mitsubishi-WF-RAC-Integration)
 (jeatheak, blues-sechseck, licence MIT), dont la référence du module WF-RAC a
 guidé ce travail. Voir `THIRD_PARTY_NOTICES.md`.
+
+Mitsubishi Heavy Industries et son logo sont des marques de Mitsubishi Heavy Industries, Ltd.

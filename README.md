@@ -60,3 +60,5 @@ The protocol is ported from [pywfrac](https://github.com/blues-sechseck/pywfrac)
 [Mitsubishi-WF-RAC-Integration](https://github.com/blues-sechseck/Mitsubishi-WF-RAC-Integration)
 (jeatheak, blues-sechseck, MIT): see `THIRD_PARTY_NOTICES.md`. This
 integration is licensed under the Apache License 2.0 (`LICENSE`).
+
+Mitsubishi Heavy Industries and its logo are trademarks of Mitsubishi Heavy Industries, Ltd.

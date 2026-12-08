@@ -163,3 +163,5 @@ Assistant integration
 [Mitsubishi-WF-RAC-Integration](https://github.com/blues-sechseck/Mitsubishi-WF-RAC-Integration)
 (jeatheak, blues-sechseck, MIT license), whose reference of the WF-RAC module
 guided this work. See `THIRD_PARTY_NOTICES.md`.
+
+Mitsubishi Heavy Industries and its logo are trademarks of Mitsubishi Heavy Industries, Ltd.

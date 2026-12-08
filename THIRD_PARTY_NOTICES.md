@@ -87,3 +87,5 @@ bytes before the receive block (`[start - 2, end - 2)`), in the app's the
 block itself, and no command is decided on a frame matching neither; a mode
 change brings the setpoint into the new mode's range; no horizontal vane, 3D auto, self-clean, Home Leave mode, external
 room temperature, operation data, energy or firmware check.
+
+Mitsubishi Heavy Industries and its logo are trademarks of Mitsubishi Heavy Industries, Ltd. This integration is unofficial and is not affiliated with, endorsed or sponsored by Mitsubishi Heavy Industries, Ltd.

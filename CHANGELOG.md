@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Docs: trademark notice for Mitsubishi Heavy Industries (no logo: its terms of use grant no right to its logos)
+
 ## [0.1.3] - 2026-12-03
 
 ### Security

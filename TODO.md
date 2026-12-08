@@ -217,3 +217,4 @@ up to date at the end of every milestone.
   (post #275). No Docker on this PC: the image was not built locally. The
   store validator (`npx github:GladysAssistant/integration-store .`) cannot
   be run from a module session: it runs at publication (main session).
+- 2026-12-08 — Logo: forbidden; https://www.mhi.com/conditions.html says no license to use its trademarks, logos and service marks is granted and that using them without MHI's approval is prohibited; holder read in the footer of https://www.mhi.com: Mitsubishi Heavy Industries, Ltd. No logo, notice added.
